@@ -1,0 +1,1 @@
+content = Something interesting { $index }
